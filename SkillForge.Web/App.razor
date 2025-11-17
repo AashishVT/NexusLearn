@@ -1,0 +1,13 @@
+@using Microsoft.AspNetCore.Components.Routing
+
+<div class="app-root">
+    <h3>SkillForge (Blazor)</h3>
+    <Router AppAssembly="@typeof(Program).Assembly">
+        <Found Context="routeData">
+            <RouteView RouteData="@routeData" />
+        </Found>
+        <NotFound>
+            <p>Sorry, there's nothing at this address.</p>
+        </NotFound>
+    </Router>
+</div>
